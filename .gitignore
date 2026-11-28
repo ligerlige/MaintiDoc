@@ -1,0 +1,7 @@
+﻿.env
+.venv/
+.local-deps/
+__pycache__/
+.streamlit/secrets.toml
+.local-tools/
+*.pdf
